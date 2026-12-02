@@ -1,4 +1,4 @@
-## Interface: 120105
+## Interface: 120107
 ## Interface-Cata: 40402
 ## Interface-Vanilla: 11509
 ## IconTexture: Interface\Icons\Spell_arcane_mindmastery
